@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamesh S | AI Engineer & Full Stack Developer</title>
+    <meta name="description" content="Professional portfolio of Kamesh S, AI Engineer, Full Stack Developer, and Software Developer. Building intelligent systems and scalable digital experiences.">
+    <meta name="keywords" content="Kamesh S, AI Engineer, Full Stack Developer, Software Developer, Freelance Developer, Machine Learning, Web Development">
+    <meta name="author" content="Kamesh S">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Canvas for Interactive Particle System -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="logo">
+                <span class="logo-bracket">&lt;</span>Kamesh<span class="logo-dot">.</span>S<span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active" id="nav-hero">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+                    <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+                    <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+                    <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+                    <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="badge fade-in" id="freelance-badge">
+                            <span class="pulse-dot"></span> Available for Freelance
+                        </div>
+                        <h1 class="hero-title fade-in">
+                            Kamesh S
+                        </h1>
+                        <h2 class="hero-subtitle fade-in">
+                            <span class="typing-text">AI Engineer</span> 
+                            <span class="separator">|</span> 
+                            <span class="typing-text">Full Stack Developer</span> 
+                            <span class="separator">|</span> 
+                            <span class="typing-text">Software Developer</span>
+                        </h2>
+                        <p class="hero-description fade-in">
+                            Building intelligent systems, scalable applications, and innovative digital experiences that bridge the gap between complex AI algorithms and intuitive user interfaces.
+                        </p>
+                        <div class="hero-actions fade-in">
+                            <a href="#projects" class="btn btn-primary" id="btn-view-work">View Projects</a>
+                            <a href="#contact" class="btn btn-secondary" id="btn-connect">Let's Connect</a>
+                        </div>
+                        <div class="social-links fade-in">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" id="social-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" id="social-linkedin">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </a>
+                            <a href="mailto:contact@example.com" class="social-icon" aria-label="Email" id="social-email">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-visual fade-in">
+                    <div class="hero-photo-card">
+                        <img src="assets/profile_suit.png" alt="Kamesh S Portrait" class="hero-photo">
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Background</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-content card-reveal">
+                        <h3>Fusing Intelligence with Web Technologies</h3>
+                        <p class="paragraph">
+                            I am a software engineer specialized in bridging the gap between cutting-edge Artificial Intelligence and modern, high-performance web applications. My work centers on creating intelligent systems that solve real-world problems and deliver elegant user experiences.
+                        </p>
+                        <p class="paragraph">
+                            Whether architecting large-scale backends, deploying neural networks, or styling micro-interactions, I treat code as a craft. I thrive at the intersection of complexity and design, turning data pipelines and model inferences into sleek, intuitive interfaces.
+                        </p>
+                        
+                        <div class="stats-row">
+                            <div class="stat-box">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">25+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Client Satisfaction</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-image-wrapper card-reveal">
+                        <!-- Custom designed canvas graphic or floating code card instead of standard portrait -->
+                        <div class="about-visual-card">
+                            <div class="code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="tab-title">engineer.js</span>
+                            </div>
+                            <div class="code-body">
+                                <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Kamesh S'</span>,
+  <span class="property">role</span>: <span class="string">'AI & Full Stack Engineer'</span>,
+  <span class="property">passion</span>: <span class="string">'Building Intelligent Systems'</span>,
+  <span class="property">strengths</span>: [
+    <span class="string">'Neural Networks'</span>,
+    <span class="string">'Scalable Architectures'</span>,
+    <span class="string">'User Experience'</span>
+  ],
+  <span class="property">coffeeDevourRate</span>: <span class="string">'9000cc/day'</span>,
+  <span class="property">currentStatus</span>: <span class="string">'Available for Freelance'</span>
+};</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai" id="filter-ai">AI & ML</button>
+                    <button class="filter-btn" data-filter="fullstack" id="filter-fullstack">Full Stack</button>
+                    <button class="filter-btn" data-filter="software" id="filter-software">Software Dev</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: AI / ML -->
+                    <div class="project-card card-reveal" data-category="ai">
+                        <div class="project-media">
+                            <div class="project-overlay-visual ai-visual">
+                                <!-- Neural Net Visual -->
+                                <div class="nodes-container">
+                                    <div class="node pulse-node" style="top: 20%; left: 20%;"></div>
+                                    <div class="node" style="top: 50%; left: 40%;"></div>
+                                    <div class="node pulse-node" style="top: 80%; left: 30%;"></div>
+                                    <div class="node" style="top: 30%; left: 70%;"></div>
+                                    <div class="node pulse-node" style="top: 70%; left: 80%;"></div>
+                                    <svg class="net-lines" width="100%" height="100%">
+                                        <line x1="20%" y1="20%" x2="40%" y2="50%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+                                        <line x1="30%" y1="80%" x2="40%" y2="50%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+                                        <line x1="40%" y1="50%" x2="70%" y2="30%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+                                        <line x1="40%" y1="50%" x2="80%" y2="70%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+                                        <line x1="70%" y1="30%" x2="80%" y2="70%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <span class="project-badge">AI & ML</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-card-title">CognitiveAgent API</h3>
+                            <p class="project-card-description">
+                                A high-throughput autonomous agent system leveraging LLMs to execute complex workflows, search retrieval, and tool integration with sub-second latency.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>LangChain</span>
+                                <span>FastAPI</span>
+                                <span>VectorDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo">
+                                    <span>Demo</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <span>Code</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Full Stack -->
+                    <div class="project-card card-reveal" data-category="fullstack">
+                        <div class="project-media">
+                            <div class="project-overlay-visual fullstack-visual">
+                                <!-- Dashboard Mock -->
+                                <div class="dashboard-mock">
+                                    <div class="mock-sidebar"></div>
+                                    <div class="mock-content">
+                                        <div class="mock-header"></div>
+                                        <div class="mock-grid">
+                                            <div class="mock-widget rect"></div>
+                                            <div class="mock-widget circle"></div>
+                                            <div class="mock-widget long"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Full Stack</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-card-title">SaaS Metrics Dashboard</h3>
+                            <p class="project-card-description">
+                                Real-time analytics platform monitoring subscription revenue, user conversion rates, and server loads, complete with interactive interactive charts and reporting tools.
+                            </p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>PostgreSQL</span>
+                                <span>Recharts</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo">
+                                    <span>Demo</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <span>Code</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Software Dev -->
+                    <div class="project-card card-reveal" data-category="software">
+                        <div class="project-media">
+                            <div class="project-overlay-visual software-visual">
+                                <!-- Command Line Mock -->
+                                <div class="cli-mock">
+                                    <div class="cli-header">bash</div>
+                                    <div class="cli-body">
+                                        <div class="cli-line"><span class="cli-prompt">$</span> npm run build</div>
+                                        <div class="cli-line success">✓ 142 modules compiled.</div>
+                                        <div class="cli-line"><span class="cli-prompt">$</span> speed-test --ping</div>
+                                        <div class="cli-line info">Latency: 4.2ms [Optimal]</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Software Dev</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-card-title">Orchestra Tasks</h3>
+                            <p class="project-card-description">
+                                A high-performance command line job scheduler written in Rust, optimized for CPU and memory usage during complex batch file processing.
+                            </p>
+                            <div class="project-tags">
+                                <span>Rust</span>
+                                <span>Tokio</span>
+                                <span>CLI</span>
+                                <span>Concurrency</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo">
+                                    <span>Demo</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <span>Code</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: AI / ML -->
+                    <div class="project-card card-reveal" data-category="ai">
+                        <div class="project-media">
+                            <div class="project-overlay-visual ai-visual-2">
+                                <!-- Model Training Curve -->
+                                <div class="chart-container">
+                                    <svg viewBox="0 0 200 100" class="chart-svg">
+                                        <!-- Grid lines -->
+                                        <line x1="20" y1="10" x2="20" y2="90" stroke="rgba(255,255,255,0.05)" />
+                                        <line x1="20" y1="90" x2="190" y2="90" stroke="rgba(255,255,255,0.05)" />
+                                        <!-- Loss curve (decay) -->
+                                        <path d="M 20 20 Q 50 80 190 85" fill="none" stroke="var(--primary-accent)" stroke-width="2.5" class="chart-path" />
+                                        <!-- Accuracy curve (rise) -->
+                                        <path d="M 20 85 Q 60 25 190 15" fill="none" stroke="var(--secondary-accent)" stroke-width="2.5" class="chart-path" />
+                                    </svg>
+                                    <div class="chart-labels">
+                                        <span class="label loss">Loss</span>
+                                        <span class="label accuracy">Accuracy</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-badge">AI & ML</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-card-title">VisionInspector</h3>
+                            <p class="project-card-description">
+                                A custom object-detection pipeline built for manufacturing quality control, achieving 99.4% accuracy in identifying structural anomalies.
+                            </p>
+                            <div class="project-tags">
+                                <span>PyTorch</span>
+                                <span>OpenCV</span>
+                                <span>YOLOv8</span>
+                                <span>Docker</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo">
+                                    <span>Demo</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <span>Code</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Full Stack -->
+                    <div class="project-card card-reveal" data-category="fullstack">
+                        <div class="project-media">
+                            <div class="project-overlay-visual fullstack-visual-2">
+                                <!-- Collaboration Mock -->
+                                <div class="nodes-collaboration">
+                                    <div class="user-bubble user-1">U1</div>
+                                    <div class="user-bubble user-2">U2</div>
+                                    <div class="sync-arrows">
+                                        <svg viewBox="0 0 100 100" width="40" height="40">
+                                            <path d="M 20 50 A 30 30 0 1 1 80 50" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="4,4" />
+                                            <path d="M 80 50 A 30 30 0 1 1 20 50" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="4,4" />
+                                        </svg>
+                                    </div>
+                                    <div class="editor-cursor"></div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Full Stack</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-card-title">CollabPad Workspace</h3>
+                            <p class="project-card-description">
+                                A collaborative real-time rich text editor utilizing CRDTs to synchronize edits between multiple users instantly, without server-side collisions.
+                            </p>
+                            <div class="project-tags">
+                                <span>TypeScript</span>
+                                <span>WebSockets</span>
+                                <span>Redis</span>
+                                <span>Yjs</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo">
+                                    <span>Demo</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <span>Code</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Software Dev -->
+                    <div class="project-card card-reveal" data-category="software">
+                        <div class="project-media">
+                            <div class="project-overlay-visual software-visual-2">
+                                <!-- Encryption Graphic -->
+                                <div class="security-mock">
+                                    <div class="key-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--primary-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    </div>
+                                    <div class="cipher-stream">011010101 10101011 00101011</div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Software Dev</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-card-title">CipherSafe Core</h3>
+                            <p class="project-card-description">
+                                A zero-knowledge encrypted database layer written in Go, focusing on local decryption and secure credential synchronization protocols.
+                            </p>
+                            <div class="project-tags">
+                                <span>Go</span>
+                                <span>Cryptography</span>
+                                <span>SQLite</span>
+                                <span>gRPC</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View Demo">
+                                    <span>Demo</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Code">
+                                    <span>Code</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Capabilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Column 1: AI & ML -->
+                    <div class="skills-column card-reveal">
+                        <div class="skills-column-header">
+                            <div class="skill-icon-wrap ai">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                            </div>
+                            <h3>AI & Machine Learning</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Deep Learning (PyTorch, TensorFlow)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Large Language Models & Agentic Workflows</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Computer Vision & NLP Pipeline Tuning</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Data Engineering & Vector Databases</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Full Stack -->
+                    <div class="skills-column card-reveal">
+                        <div class="skills-column-header">
+                            <div class="skill-icon-wrap fullstack">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                            </div>
+                            <h3>Full Stack Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React, Next.js, HTML5/CSS3</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js, Express, REST/GraphQL APIs</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Relational & NoSQL (Postgres, MongoDB)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>State Management & WebSockets</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Software Dev & Cloud -->
+                    <div class="skills-column card-reveal">
+                        <div class="skills-column-header">
+                            <div class="skill-icon-wrap software">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                            </div>
+                            <h3>Systems & Engineering</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Core Systems (Go, Rust, Python)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Docker, Kubernetes, CI/CD Actions</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Cloud Platforms (AWS, GCP)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Performance Tuning & Architecture</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">What I Offer</span>
+                    <h2 class="section-title">Freelance Services</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card card-reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3 class="service-title">Autonomous AI Integration</h3>
+                        <p class="service-description">
+                            Integrate LLMs, custom vector search layers, and multi-agent frameworks into your systems to automate customer service, content generation, or internal tooling.
+                        </p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card card-reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3 class="service-title">Full-Stack SaaS Development</h3>
+                        <p class="service-description">
+                            End-to-end design and build of web applications using responsive React interfaces and highly optimized database backends with authentication and subscription models.
+                        </p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card card-reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="service-title">Scalable API Design & Cloud</h3>
+                        <p class="service-description">
+                            Create secure, RESTful, or gRPC APIs in Node, Go, or Python. Deploy pipelines using Docker containerization and host them reliably on AWS or GCP.
+                        </p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card card-reveal">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <h3 class="service-title">System Performance Audit</h3>
+                        <p class="service-description">
+                            Identify performance bottlenecks, optimize heavy queries, design custom cache layers, and clean up software architecture to scale your products.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Get In Touch</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info card-reveal">
+                        <h3>Let's collaborate on your next vision</h3>
+                        <p class="paragraph">
+                            I am open to freelance work, software consulting, and technical contract projects. If you have a challenging problem or a project that needs a combination of AI depth and full-stack strength, reach out!
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-item-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="contact-item-content">
+                                    <span class="contact-label">Email Me</span>
+                                    <a href="mailto:kamesh.s.dev@example.com" class="contact-value">kamesh.s.dev@example.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="contact-item-content">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Remote (Available Globally)</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                </div>
+                                <div class="contact-item-content">
+                                    <span class="contact-label">Availability</span>
+                                    <span class="contact-value">Open for Freelance Projects</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card card-reveal">
+                        <form id="portfolio-contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="contact-name" name="name" required placeholder=" ">
+                                    <label for="contact-name">Your Name</label>
+                                    <span class="error-msg" id="name-error">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="contact-email" name="email" required placeholder=" ">
+                                    <label for="contact-email">Your Email</label>
+                                    <span class="error-msg" id="email-error">Please enter a valid email</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="contact-subject" name="subject" required placeholder=" ">
+                                <label for="contact-subject">Subject</label>
+                                <span class="error-msg" id="subject-error">Subject is required</span>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="contact-message" name="message" required rows="6" placeholder=" "></textarea>
+                                <label for="contact-message">Your Message</label>
+                                <span class="error-msg" id="message-error">Message cannot be empty</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="btn-submit-form">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loader"></span>
+                            </button>
+                            
+                            <div class="form-status" id="form-status-msg"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Kamesh S. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+                <a href="mailto:contact@example.com" aria-label="Email">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="script.js" type="module"></script>
+</body>
+</html>
